@@ -1,9 +1,9 @@
 ## Nginx
 Asennetaan Nginx-web-palvelin:
 
-Kaikki Nginx tiedostot löytyy kansiosta **/etc/nginx/**. 
+Kaikki Nginx tiedostot löytyvät kansiosta **/etc/nginx/**. 
 
-Pääkonfigurointitiedosto Nginx on **/etc/nginx/nginx.conf**.
+Pääkonfigurointitiedosto on **/etc/nginx/nginx.conf**.
 
 Asennetaan:
 ```
@@ -17,4 +17,4 @@ sudo systemctl enable nginx
 sudo systemctl start nginx
 ```
 
-Testaus, osoitteessa: localhost
+Testaus, osoitteessa: **localhost**
