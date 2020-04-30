@@ -1,11 +1,11 @@
 ## Nginx
-Asennetaan Nginx-web-palvelin:
+Asennetaan Nginx-web-palvelin, v1.14:
 
 Kaikki Nginx tiedostot löytyvät kansiosta **/etc/nginx/**. 
 
 Pääkonfigurointitiedosto on **/etc/nginx/nginx.conf**.
 
-Asennetaan:
+Asennetaan (sudo:na tai pääkäyttäjänä):
 ```
 yum install nginx
 ```
