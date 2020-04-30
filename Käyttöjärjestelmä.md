@@ -57,10 +57,3 @@ firewall-cmd --runtime-to-permanent
 
 Sivun lataus
 https://localhost:10000/
-
-## Nginx
-Asennetaan Nginx-web-palvelin:
-
-Kaikki Nginx tiedostot löytyy kansiosta **/etc/nginx/**. 
-
-Pääkonfigurointitiedosto Nginx on **/etc/nginx/nginx.conf**.
